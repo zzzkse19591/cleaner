@@ -1,0 +1,7 @@
+# 배포에는 정리기 화면 · rules/ · data/ 만 — 쓰는 사람에게 필요한 것만
+tools/
+.claude/
+진단/
+정리본/
+정리/
+README.md
